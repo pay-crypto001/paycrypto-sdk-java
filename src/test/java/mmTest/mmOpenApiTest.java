@@ -29,7 +29,8 @@ public class mmOpenApiTest {
 
     String host = "https://mmapi-sandbox.paycrypto.com";
     private static final String apiKey = "beea25b058f4418dbb7eb6ea2a7d5767";
-    private static final String apiSecret = "4de93682-7d65-44af-939d-719fa599b916";
+private static final String apiSecret = "4de93682-7d65-44af-939d-719fa599b916";
+
     private static final String apiPassphrase = "123123";
 
     @Before
