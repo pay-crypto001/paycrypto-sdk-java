@@ -27,14 +27,10 @@ import java.util.Map;
  */
 public class mmOpenApiTest {
 
-//    String host = "https://mmapi-sandbox.paycrypto.com";
-//    private static final String apiKey = "beea25b058f4418dbb7eb6ea2a7d5767";
-//private static final String apiSecret = "4de93682-7d65-44af-939d-719fa599b916";
-//
-    String host = "https://mmapi.native.financial";
-    //mm 生产 haseyi971122@gmail.com
-    private static final String apiKey = "693d844f324f4241af9bdee14811c1dc";
-    private static final String apiSecret = "564100e2-c427-4eef-af71-25564a17882a";
+    String host = "https://mmapi-sandbox.paycrypto.com";
+    private static final String apiKey = "beea25b058f4418dbb7eb6ea2a7d5767";
+private static final String apiSecret = "4de93682-7d65-44af-939d-719fa599b916";
+
     private static final String apiPassphrase = "123123";
 
     @Before
